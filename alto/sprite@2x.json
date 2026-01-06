@@ -3,77 +3,77 @@
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 128,
+    "x": 166,
     "y": 50
   },
   "airport_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 162,
-    "y": 50
-  },
-  "alcohol_shop_11": {
-    "height": 34,
-    "pixelRatio": 2,
-    "width": 34,
     "x": 94,
     "y": 0
   },
-  "amusement_park_11": {
+  "alcohol_shop_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 128,
     "y": 0
   },
-  "aquarium_11": {
+  "amusement_park_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 162,
     "y": 0
   },
-  "art_gallery_11": {
+  "aquarium_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 0,
     "y": 94
   },
-  "attraction_11": {
+  "art_gallery_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 34,
     "y": 94
   },
-  "bakery_11": {
+  "attraction_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 68,
     "y": 94
   },
-  "bank_11": {
+  "bakery_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 102,
     "y": 94
   },
-  "bar_11": {
+  "bank_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 136,
     "y": 94
   },
-  "beer_11": {
+  "bar_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 0,
+    "y": 128
+  },
+  "beer_11": {
+    "height": 34,
+    "pixelRatio": 2,
+    "width": 34,
+    "x": 34,
     "y": 128
   },
   "bicycle_11": {
@@ -87,91 +87,91 @@
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 34,
+    "x": 68,
     "y": 128
   },
   "bus_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 68,
+    "x": 102,
     "y": 128
   },
   "cafe_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 102,
+    "x": 136,
     "y": 128
   },
   "campsite_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 136,
-    "y": 128
-  },
-  "car_11": {
-    "height": 34,
-    "pixelRatio": 2,
-    "width": 34,
     "x": 0,
     "y": 162
   },
-  "castle_11": {
+  "car_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 34,
     "y": 162
   },
-  "cemetery_11": {
+  "castle_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 68,
     "y": 162
   },
-  "cinema_11": {
+  "cemetery_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 102,
     "y": 162
   },
-  "circle_11": {
+  "cinema_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 136,
     "y": 162
   },
-  "circle_stroked_11": {
+  "circle_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 170,
     "y": 94
   },
-  "clothing_store_11": {
+  "circle_stroked_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 204,
     "y": 94
   },
-  "college_11": {
+  "clothing_store_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 238,
     "y": 94
   },
-  "dentist_11": {
+  "college_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 272,
+    "y": 94
+  },
+  "dentist_11": {
+    "height": 34,
+    "pixelRatio": 2,
+    "width": 34,
+    "x": 306,
     "y": 94
   },
   "directions_walk": {
@@ -185,154 +185,161 @@
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 306,
+    "x": 340,
     "y": 94
   },
   "dog_park_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 340,
-    "y": 94
+    "x": 170,
+    "y": 128
   },
   "drinking_water_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 170,
+    "x": 204,
     "y": 128
   },
   "embassy_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 204,
+    "x": 238,
     "y": 128
   },
   "entrance_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 238,
+    "x": 272,
     "y": 128
   },
   "fast_food_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 272,
+    "x": 306,
     "y": 128
   },
   "ferry_terminal_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 306,
+    "x": 340,
     "y": 128
   },
   "fire_station_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 340,
-    "y": 128
-  },
-  "fuel_11": {
-    "height": 34,
-    "pixelRatio": 2,
-    "width": 34,
     "x": 170,
     "y": 162
   },
-  "garden_11": {
+  "forest": {
+    "height": 38,
+    "pixelRatio": 2,
+    "width": 38,
+    "x": 128,
+    "y": 50
+  },
+  "fuel_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 204,
     "y": 162
   },
-  "golf_11": {
+  "garden_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 238,
     "y": 162
   },
-  "grocery_11": {
+  "golf_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 272,
     "y": 162
   },
-  "harbor_11": {
+  "grocery_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 306,
     "y": 162
   },
-  "heliport_11": {
+  "harbor_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 340,
     "y": 162
   },
+  "heliport_11": {
+    "height": 34,
+    "pixelRatio": 2,
+    "width": 34,
+    "x": 200,
+    "y": 50
+  },
   "hospital_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 196,
+    "x": 234,
     "y": 50
   },
   "ice_cream_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 230,
+    "x": 268,
     "y": 50
   },
   "information_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 264,
+    "x": 302,
     "y": 50
   },
   "laundry_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 298,
+    "x": 336,
     "y": 50
   },
   "library_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 332,
-    "y": 50
+    "x": 196,
+    "y": 0
   },
   "lodging_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 366,
-    "y": 50
+    "x": 230,
+    "y": 0
   },
   "marker_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 196,
+    "x": 264,
     "y": 0
   },
   "monument_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 230,
+    "x": 298,
     "y": 0
   },
   "mountain_11": {
@@ -346,14 +353,14 @@
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 264,
+    "x": 332,
     "y": 0
   },
   "music_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 298,
+    "x": 366,
     "y": 0
   },
   "oneway": {
@@ -367,8 +374,8 @@
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 332,
-    "y": 0
+    "x": 0,
+    "y": 196
   },
   "park_alt": {
     "height": 50,
@@ -381,140 +388,140 @@
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 366,
-    "y": 0
+    "x": 34,
+    "y": 196
   },
   "picnic_site_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 0,
+    "x": 68,
     "y": 196
   },
   "pitch_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 34,
+    "x": 102,
     "y": 196
   },
   "place_of_worship_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 68,
+    "x": 136,
     "y": 196
   },
   "playground_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 102,
+    "x": 170,
     "y": 196
   },
   "police_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 136,
+    "x": 204,
     "y": 196
   },
   "post_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 170,
+    "x": 238,
     "y": 196
   },
   "prison_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 204,
+    "x": 272,
     "y": 196
   },
   "rail_light_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 238,
+    "x": 306,
     "y": 196
   },
   "rail_metro_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 272,
+    "x": 340,
     "y": 196
   },
   "railway_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 306,
-    "y": 196
-  },
-  "religious_christian_11": {
-    "height": 34,
-    "pixelRatio": 2,
-    "width": 34,
-    "x": 340,
-    "y": 196
-  },
-  "religious_jewish_11": {
-    "height": 34,
-    "pixelRatio": 2,
-    "width": 34,
     "x": 0,
     "y": 230
   },
-  "religious_muslim_11": {
+  "religious_christian_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 34,
     "y": 230
   },
-  "restaurant_11": {
+  "religious_jewish_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 68,
     "y": 230
   },
+  "religious_muslim_11": {
+    "height": 34,
+    "pixelRatio": 2,
+    "width": 34,
+    "x": 102,
+    "y": 230
+  },
+  "restaurant_11": {
+    "height": 34,
+    "pixelRatio": 2,
+    "width": 34,
+    "x": 136,
+    "y": 230
+  },
   "road_1": {
     "height": 28,
     "pixelRatio": 2,
     "width": 28,
-    "x": 68,
+    "x": 144,
     "y": 298
   },
   "road_2": {
     "height": 28,
     "pixelRatio": 2,
     "width": 40,
-    "x": 96,
+    "x": 172,
     "y": 298
   },
   "road_3": {
     "height": 28,
     "pixelRatio": 2,
     "width": 51,
-    "x": 136,
+    "x": 212,
     "y": 298
   },
   "road_4": {
     "height": 28,
     "pixelRatio": 2,
     "width": 62,
-    "x": 187,
+    "x": 263,
     "y": 298
   },
   "road_5": {
     "height": 28,
     "pixelRatio": 2,
     "width": 72,
-    "x": 249,
+    "x": 325,
     "y": 298
   },
   "road_6": {
@@ -528,127 +535,127 @@
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 102,
+    "x": 170,
     "y": 230
   },
   "school_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 136,
+    "x": 204,
     "y": 230
   },
   "shop_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 170,
+    "x": 238,
     "y": 230
   },
   "stadium_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 204,
+    "x": 272,
     "y": 230
   },
   "star_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 238,
+    "x": 306,
     "y": 230
   },
   "suitcase_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 272,
+    "x": 340,
     "y": 230
   },
   "swimming_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 306,
-    "y": 230
-  },
-  "theatre_11": {
-    "height": 34,
-    "pixelRatio": 2,
-    "width": 34,
-    "x": 340,
-    "y": 230
-  },
-  "toilet_11": {
-    "height": 34,
-    "pixelRatio": 2,
-    "width": 34,
     "x": 0,
     "y": 264
   },
-  "town_hall_11": {
+  "theatre_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 34,
     "y": 264
   },
-  "triangle_11": {
+  "toilet_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 68,
     "y": 264
   },
-  "triangle_stroked_11": {
+  "town_hall_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 102,
     "y": 264
   },
-  "us-highway_1": {
+  "triangle_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 136,
     "y": 264
   },
-  "us-highway_2": {
+  "triangle_stroked_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
     "x": 170,
     "y": 264
   },
+  "us-highway_1": {
+    "height": 34,
+    "pixelRatio": 2,
+    "width": 34,
+    "x": 204,
+    "y": 264
+  },
+  "us-highway_2": {
+    "height": 34,
+    "pixelRatio": 2,
+    "width": 34,
+    "x": 238,
+    "y": 264
+  },
   "us-highway_3": {
     "height": 34,
     "pixelRatio": 2,
     "width": 42,
-    "x": 204,
+    "x": 272,
     "y": 264
   },
   "us-interstate_1": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 246,
+    "x": 314,
     "y": 264
   },
   "us-interstate_2": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 280,
+    "x": 348,
     "y": 264
   },
   "us-interstate_3": {
     "height": 34,
     "pixelRatio": 2,
     "width": 42,
-    "x": 314,
-    "y": 264
+    "x": 0,
+    "y": 298
   },
   "us-state_1": {
     "height": 28,
@@ -696,14 +703,14 @@
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 356,
-    "y": 264
+    "x": 42,
+    "y": 298
   },
   "volcano_11": {
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 0,
+    "x": 76,
     "y": 298
   },
   "wave": {
@@ -717,7 +724,7 @@
     "height": 34,
     "pixelRatio": 2,
     "width": 34,
-    "x": 34,
+    "x": 110,
     "y": 298
   }
 }
